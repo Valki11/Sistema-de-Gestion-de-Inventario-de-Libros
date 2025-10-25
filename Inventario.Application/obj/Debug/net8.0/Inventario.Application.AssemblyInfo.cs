@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Inventario.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f02b8b8c92761b115f9a1c71885536dc4c559f2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+06e5be2414de7d3e8ba6ccdff11b87be4d58a877")]
 [assembly: System.Reflection.AssemblyProductAttribute("Inventario.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Inventario.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

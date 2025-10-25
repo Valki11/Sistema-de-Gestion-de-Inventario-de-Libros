@@ -68,7 +68,7 @@ public class BibliotecaDbContext : DbContext
 
             entity.Property(e => e.IdPrestamo)
                 .HasColumnName("ID_PRESTAMO")
-                .ValueGeneratedOnAdd(); // 👈 importante para que EF Core entienda que Oracle genera el ID
+                .ValueGeneratedOnAdd(); 
 
             entity.Property(e => e.FechaRegistroPrestamo).HasColumnName("FECHA_REGISTRO_PRESTAMO");
             entity.Property(e => e.IdLibro).HasColumnName("ID_LIBRO");
@@ -138,8 +138,8 @@ internal sealed class LibroConfig : IEntityTypeConfiguration<Libro>
         b.Property(x => x.IdAutor).HasColumnName("ID_AUTOR").IsRequired();
         b.Property(x => x.FechaRegistro).HasColumnName("FECHA_REGISTRO");
         b.Property(x => x.EstadoLibro).HasColumnName("ESTADO_LIBRO").HasMaxLength(20);
-
-        b.HasOne(x => x.Autor)
+       
+       b.HasOne(x => x.Autor)
             .WithMany(a => a.Libros)
             .HasForeignKey(x => x.IdAutor)
             .HasConstraintName("FK_LIBRO_AUTOR");

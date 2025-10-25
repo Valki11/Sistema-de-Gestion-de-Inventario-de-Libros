@@ -12,7 +12,6 @@ public class AuthService : IAuthService
 
     public async Task<LoginResponseDto?> LoginAsync(LoginRequestDto request, CancellationToken ct = default)
     {
-        // 🔎 Log: mostrar valores en texto y en ASCII
         Console.WriteLine($"[REQ] Usuario='{request.NombreUsuario}' (len={request.NombreUsuario?.Length})");
         if (!string.IsNullOrEmpty(request.NombreUsuario))
             Console.WriteLine("[REQ] Usuario HEX=" + string.Join(" ", request.NombreUsuario.Select(c => ((int)c).ToString())));
